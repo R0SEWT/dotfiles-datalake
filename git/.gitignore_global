@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.env
+__pycache__/
+*.pyc
+node_modules/
+.venv/
