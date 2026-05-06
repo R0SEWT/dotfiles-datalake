@@ -1,0 +1,20 @@
+# Beads internal data
+.beads/embeddeddolt/
+.dolt/
+*.db
+.beads-credential-key
+
+# Secrets
+.env
+*.env
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
